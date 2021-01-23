@@ -1,19 +1,19 @@
 # Motors
-| PWM           | Functions (what for) | motor controller type | Motor type             | Current/ PDP Port         |
-|---------------|----------------------|-----------------------|------------------------|---------------------------|
-| 0             |                      | Victor SPX            | CIM                    |  40A (13)   |
-| 0             |                      | Victor SPX            | CIM                    |  40A (12)   |
-| 1             |                      | Victor SPX            | CIM                    |  40A (14)   |
-| 1             |                      | Victor SPX            | CIM                    |  40A (15)   |
-| 2             |                      | Victor SP             | AndyMark Red line 1x   |  40A ( 2 )  |
-| 3             |                      | Victor SP             | ?                      |  20A ( 9 )  |
-| 5             |                      | Victor SP             | CIM                    |  40A ( 0 )  |
-| 5             |                      |                       | CIM                    |  40A ( 1 )  |
-| 6             |                      |                       | PGM 1x                 |  20A ( 8 )  |
-| 7             |                      |                       |                        |  20A ( 6 )  |
-| 8             |                      |                       |                        |  20A ( 7 )  |
-| 9             |                      |                       |                        |             |
-| 10            |                      |                       |                        |             |
+|  Component    |  Total Motors Used   | Motor Type 1 & Amount |     Motor Type 2 & Amount      | Mechanically Connected | Direction  |
+|---------------|----------------------|-----------------------|--------------------------------|------------------------------------------|
+|  Drive Train  |           8          |         4 CIMs        |4 Andy Mark NeveRest w/ Encoder|  40A (13)              |
+|  Tower Climb  |                      |                       |                                |  40A (12)              |
+|    Shooter    |                      |                       |                                |  40A (14)              |
+|               |                      |                       |                                |  40A (15)              | 
+|               |                      |                       |                                |  40A ( 2 )             |
+|               |                      |                       |                                |  20A ( 9 )             |
+|               |                      |                       |                                |  40A ( 0 )             |
+|               |                      |                       |                                |  40A ( 1 )             |
+|               |                      |                       |                                |  20A ( 8 )             |
+|               |                      |                       |                                |  20A ( 6 )             |
+|               |                      |                       |                                |  20A ( 7 )             |
+|               |                      |                       |                                |                        |
+|               |                      |                       |                                |                        |
  
 # Control System Components List    
 | Component       | Weight | Length   | Width    | Height           | Bolt Size        | Drill Size |Cost | KOP?|
@@ -32,3 +32,5 @@
 | Victor SP       |        |          |          |                  | #8 1 in             | 3/16       |  |  |
 | Vicotr SPX      |        |          |          |                  | #6 1/2 in           | 5/32       |  |  |
 | Talon           |        |          |          |                  | #6 1 in             | 5/32       |  |  |
+
+
