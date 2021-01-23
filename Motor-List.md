@@ -1,19 +1,13 @@
 # Motors
-|  Component    |  Total Motors Used   | Motor Type 1 & Amount |     Motor Type 2 & Amount      | Mechanically Connected | Direction  |
-|---------------|----------------------|-----------------------|--------------------------------|------------------------------------------|
-|  Drive Train  |           8          |         4 CIMs        |4 Andy Mark NeveRest w/ Encoder|  40A (13)              |
-|  Tower Climb  |                      |                       |                                |  40A (12)              |
-|    Shooter    |                      |                       |                                |  40A (14)              |
-|               |                      |                       |                                |  40A (15)              | 
-|               |                      |                       |                                |  40A ( 2 )             |
-|               |                      |                       |                                |  20A ( 9 )             |
-|               |                      |                       |                                |  40A ( 0 )             |
-|               |                      |                       |                                |  40A ( 1 )             |
-|               |                      |                       |                                |  20A ( 8 )             |
-|               |                      |                       |                                |  20A ( 6 )             |
-|               |                      |                       |                                |  20A ( 7 )             |
-|               |                      |                       |                                |                        |
-|               |                      |                       |                                |                        |
+|  Component |Total Motors Used|Motor Type 1 & Amount |Motor Type 2 & Amount| Mechanically Connected | Direction  | Motor Names |
+|------------|-----------------|----------------------|---------------------|------------------------|------------|-------------|
+|Drive Train |        8        |         4 CIMs       |4 Andy Mark NeveRest w/ Encoder|   No         |  Unknown   | FR, FL, BR, BL |
+|Tower Climb |        4        | 4 Andy Mark Red Line |         N/A      |Yes, Dual 775 Sport Gearbox 13:1 | FWD  | FR2,FL2, BR2, BL2 |
+|Shooter     |        3        |         2 CIMs       |     1 PG or Red Line   |      No        | Unknown         | SA, SB, LDR |
+
+
+
+
  
 # Control System Components List    
 | Component       | Weight | Length   | Width    | Height           | Bolt Size        | Drill Size |Cost | KOP?|
