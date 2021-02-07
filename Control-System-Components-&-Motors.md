@@ -1,7 +1,7 @@
 # Motors
 |  Component |Total Motors Used|Motor Type 1 & Amount |Motor Type 2 & Amount| Mechanically Connected | Direction  | Motor Names |
 |------------|-----------------|----------------------|---------------------|------------------------|------------|-------------|
-|Drive Train |        8        |         4 CIMs       |4 Andy Mark NeveRest w/ Encoder|   No         |  Unknown   | FR, FL, BR, BL, FR2,FL2, BR2, BL2 |
+|Drive Train |        8        | 4 NeveRest w/ Encoder|4 Andy Mark |   No    |  Unknown   | FR, FL, BR, BL, FR2,FL2, BR2, BL2 |
 |Tower Climb |        4        | 4 Andy Mark Red Line |         N/A      |Yes, Dual 775 Sport Gearbox 13:1 | FWD  | TL1, TL2, TR1, TR2 |
 |Shooter     |        3        |         2 CIMs       |     1 PG or Red Line   |      No        | Unknown         | SA, SB, LDR |
 
