@@ -1,5 +1,5 @@
 
-This reference may be helpful for determining which fuses to use for a motor: [Vex Robotics](motors.vex.com). Any motor with a max power of greater than 330 should be on the 40A breaker.
+This reference may be helpful for determining which fuses to use for a motor: motors.vex.com. Any motor with a max power of greater than 330 should be on the 40A breaker.
 # Motor connections
 | PWM           | Functions (what for) | motor controller type | Motor type             | Current/ PDP Port         |
 |---------------|----------------------|-----------------------|------------------------|---------------------------|
