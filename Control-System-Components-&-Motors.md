@@ -3,8 +3,12 @@ This reference may be helpful for determining which fuses to use for a motor: mo
 # Motor connections
 | PWM           | Functions (what for) | motor controller type | Motor type             | Current/ PDP Port         |
 |---------------|----------------------|-----------------------|------------------------|---------------------------|
-
-
+|               |      FR              |                       |                        |                           |
+|               |      FL              |                       |                        |                           |
+|               |      FR              |                       |                        |                           |
+|               |      FR              |                       |                        |                           |
+|               |      FR              |                       |                        |                           |
+|               |      FR              |                       |                        |                           |
 # Motors
 |  Component |Total Motors Used|Motor Type 1 & Amount |Motor Type 2 & Amount| Mechanically Connected | Direction  | Motor Names |
 |------------|-----------------|----------------------|---------------------|------------------------|------------|-------------|
