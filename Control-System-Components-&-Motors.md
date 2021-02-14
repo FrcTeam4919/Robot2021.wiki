@@ -1,23 +1,23 @@
 
 This reference may be helpful for determining which fuses to use for a motor: [VEX Robotics Motor Table](Http://motors.vex.com). Any motor with a max power of greater than 330 should be on the 40A breaker.
 # Motor connections
-| PWM/CAN       | Functions (Direction)| Motor controller type | Motor type             | Max Power/Breaker/ PDP Port|
-|---------------|----------------------|-----------------------|------------------------|---------------------------|
-|     CAN       |      DFR             |      Victor SPX       |          CIM           |            40             |
-|     CAN       |      DFL             |      Victor SPX       |          CIM           |            40             |
-|     CAN       |      DBR             |      Victor SPX       |          CIM           |            40             |
-|     CAN       |      DBL             |      Victor SPX       |          CIM           |            40             |
-|     CAN       |      SFR             |      Victor SPX       |          PG            |            30             |
-|     CAN       |      SFL             |      Victor SPX       |          PG            |            30             |
-|     CAN       |      SBR             |      Victor SPX       |          PG            |            30             |
-|     CAN       |      SBL             |      Victor SPX       |          PG            |            30             |
-|     CAN       |      TL1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |            40             |
-|     CAN       |      TL2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |            40             |
-|     CAN       |      TR1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |            40             |
-|     CAN       |      TR2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |            40             |
-|     CAN       |      SA              |      Victor SPX       |         CIM            |            30             |
-|     CAN       |      SB              |      Victor SPX       |         CIM            |            30             |
-|     PWM       |      LDR             |      Victor SP        |          PG            |            30             |
+| PWM/CAN       | Functions (Direction)| Motor controller type | Motor type             |  PDP Port |   DIO  |
+|---------------|----------------------|-----------------------|------------------------|-----------|--------|
+|     CAN       |      DFR             |      Victor SPX       |          CIM           |     40    |   N/A  |
+|     CAN       |      DFL             |      Victor SPX       |          CIM           |     40    |   N/A  |
+|     CAN       |      DBR             |      Victor SPX       |          CIM           |     40    |   N/A  |
+|     CAN       |      DBL             |      Victor SPX       |          CIM           |     40    |   N/A  |
+|     CAN       |      SFR             |      Victor SPX       |          PG            |     30    |   1/2  |
+|     CAN       |      SFL             |      Victor SPX       |          PG            |     30    |   3/4  |
+|     CAN       |      SBR             |      Victor SPX       |          PG            |     30    |   5/6  |
+|     CAN       |      SBL             |      Victor SPX       |          PG            |     30    |   7/8  |
+|     CAN       |      TL1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
+|     CAN       |      TL2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
+|     CAN       |      TR1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
+|     CAN       |      TR2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
+|     CAN       |      SA              |      Victor SPX       |         CIM            |     30    |   N/A  |
+|     CAN       |      SB              |      Victor SPX       |         CIM            |     30    |   N/A  |
+|     PWM       |      LDR             |      Victor SP        |          PG            |     30    |   N/A (if needed tho 9/10)  |
 
 # Motors
 |  Component |Total Motors Used|Motor Type 1 & Amount |Motor Type 2 & Amount| Mechanically Connected | Direction  | Motor Names |
