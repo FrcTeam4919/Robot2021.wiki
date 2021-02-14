@@ -3,21 +3,21 @@ This reference may be helpful for determining which fuses to use for a motor: [V
 # Motor connections
 | PWM/CAN       | Functions (Direction)| Motor controller type | Motor type             | Max Power/Breaker/ PDP Port|
 |---------------|----------------------|-----------------------|------------------------|---------------------------|
-|               |      DFR             |      Victor SPX       |          CIM           |           CAN             |
-|               |      DFL             |      Victor SPX       |          CIM           |           CAN             |
-|               |      DBR             |      Victor SPX       |          CIM           |           CAN             |
-|               |      DBL             |      Victor SPX       |          CIM           |           CAN             |
-|               |      SFR             |      Victor SPX       |          PG            |           CAN             |
-|               |      SFL             |      Victor SPX       |          PG            |           CAN             |
-|               |      SBR             |      Victor SPX       |          PG            |           CAN             |
-|               |      SBL             |      Victor SPX       |          PG            |           CAN             |
-|               |      TL1  (FWD)      |                       |   Andy Mark Red Line   |                           |
-|               |      TL2  (FWD)      |                       |   Andy Mark Red Line   |                           |
-|               |      TR1  (FWD)      |                       |   Andy Mark Red Line   |                           |
-|               |      TR2  (FWD)      |                       |   Andy Mark Red Line   |                           |
-|               |      SA              |                       |         CIM            |                           |
-|               |      SB              |                       |         CIM            |                           |
-|               |      LDR             |                       |          PG            |                           |
+|     CAN       |      DFR             |      Victor SPX       |          CIM           |            40             |
+|     CAN       |      DFL             |      Victor SPX       |          CIM           |            40             |
+|     CAN       |      DBR             |      Victor SPX       |          CIM           |            40             |
+|     CAN       |      DBL             |      Victor SPX       |          CIM           |            40             |
+|     CAN       |      SFR             |      Victor SPX       |          PG            |            30             |
+|     CAN       |      SFL             |      Victor SPX       |          PG            |            30             |
+|     CAN       |      SBR             |      Victor SPX       |          PG            |            30             |
+|     CAN       |      SBL             |      Victor SPX       |          PG            |            30             |
+|     CAN       |      TL1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |            40             |
+|     CAN       |      TL2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |            40             |
+|     CAN       |      TR1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |            40             |
+|     CAN       |      TR2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |            40             |
+|     CAN       |      SA              |      Victor SPX       |         CIM            |            30             |
+|     CAN       |      SB              |      Victor SPX       |         CIM            |            30             |
+|     PWM       |      LDR             |      Victor SP        |          PG            |            30             |
 
 # Motors
 |  Component |Total Motors Used|Motor Type 1 & Amount |Motor Type 2 & Amount| Mechanically Connected | Direction  | Motor Names |
