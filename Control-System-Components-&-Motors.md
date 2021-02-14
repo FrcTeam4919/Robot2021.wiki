@@ -7,17 +7,17 @@ This reference may be helpful for determining which fuses to use for a motor: [V
 |     CAN       |      DFL             |      Victor SPX       |          CIM           |     40    |   N/A  |
 |     CAN       |      DBR             |      Victor SPX       |          CIM           |     40    |   N/A  |
 |     CAN       |      DBL             |      Victor SPX       |          CIM           |     40    |   N/A  |
-|     CAN       |      SFR             |      Victor SPX       |          PG            |     30    |   1/2  |
-|     CAN       |      SFL             |      Victor SPX       |          PG            |     30    |   3/4  |
-|     CAN       |      SBR             |      Victor SPX       |          PG            |     30    |   5/6  |
-|     CAN       |      SBL             |      Victor SPX       |          PG            |     30    |   7/8  |
+|     CAN       |      SFR             |      Victor SPX       |          PG            |     30    |   0/1  |
+|     CAN       |      SFL             |      Victor SPX       |          PG            |     30    |   2/3  |
+|     CAN       |      SBR             |      Victor SPX       |          PG            |     30    |   4/5  |
+|     CAN       |      SBL             |      Victor SPX       |          PG            |     30    |   6/7  |
 |     CAN       |      TL1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
 |     CAN       |      TL2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
 |     CAN       |      TR1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
 |     CAN       |      TR2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
 |     CAN       |      SA              |      Victor SPX       |         CIM            |     30    |   N/A  |
 |     CAN       |      SB              |      Victor SPX       |         CIM            |     30    |   N/A  |
-|     PWM       |      LDR             |      Victor SP        |          PG            |     30    |   N/A (if needed tho 9/10)  |
+|     PWM (0)   |      LDR             |      Victor SP        |          PG            |     30    |   N/A (if needed tho 9/10)  |
 
 # Motors
 |  Component |Total Motors Used|Motor Type 1 & Amount |Motor Type 2 & Amount| Mechanically Connected | Direction  | Motor Names |
