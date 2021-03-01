@@ -7,10 +7,10 @@ This reference may be helpful for determining which fuses to use for a motor: [V
 |     CAN       |      DFL             |      Victor SPX       |          CIM           |     40    |   N/A  |
 |     CAN       |      DBR             |      Victor SPX       |          CIM           |     40    |   N/A  |
 |     CAN       |      DBL             |      Victor SPX       |          CIM           |     40    |   N/A  |
-|     CAN       |      SFR             |      Victor SPX       |          PG            |     30    |   0/1  |
+|     CAN       |      SFR             |      Victor SPX       |          PG            |     30    |   6/7  |
 |     CAN       |      SFL             |      Victor SPX       |          PG            |     30    |   2/3  |
 |     CAN       |      SBR             |      Victor SPX       |          PG            |     30    |   4/5  |
-|     CAN       |      SBL             |      Victor SPX       |          PG            |     30    |   6/7  |
+|     CAN       |      SBL             |      Victor SPX       |          PG            |     30    |   0/1  |
 |     CAN       |      TL1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
 |     CAN       |      TL2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
 |     CAN       |      TR1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
