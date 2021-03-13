@@ -19,6 +19,10 @@ PP15/45-HOUSING W/SPG-BLACK
 * https://www.digikey.com/en/products/detail/anderson-power-products-inc/1327G6-BK/10650286
 * $12.82 (Qty 25)
 
+120 ohm resistor 
+* https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT120R/1741278
+* .10 ea. Qty 10
+
 
 # Automation Direct $35 at automjationdirect.com by Aug. 31, 2021
 * https://www.automationdirect.com/videos/video?videoToPlay=G2D82iNV33g
@@ -35,10 +39,6 @@ Z+F ferrule, 18 AWG, white, 8mm ferrule length. Package of 500.
 Z+F ferrule, 14 AWG, blue, follows DIN standard, 12mm ferrule length. Package of 500.
 * https://www.automationdirect.com/adc/shopping/catalog/wiring_solutions/z+f_-_wire_end_connectors_(ul_listings_on_most_connectors)/insulated_ferrules/standard_color_single_wire/v30ae000053
 * 1.50
-
-120 ohm resistor 
-* https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT120R/1741278
-* .10 ea.
 
 # TE Connectivity $25 at TE.com by Sep. 30, 2021
 AMPMODU MTE, Housing, Plug, Wire-to-Board, 3 Position, 2.54mm [.1in] Centerline, Crimp / Insulation Displacement Crimp (IDC), 1 Row
