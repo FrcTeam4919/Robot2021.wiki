@@ -1,22 +1,22 @@
 
 This reference may be helpful for determining which fuses to use for a motor: [VEX Robotics Motor Table](Http://motors.vex.com). Any motor with a max power of greater than 330 should be on the 40A breaker.
 # Motor connections
-| PWM/CAN       | Names (Functions)| Motor controller type | Motor type             |  PDP Port |   DIO  |
-|---------------|----------------------|-----------------------|------------------------|-----------|--------|
-|     CAN       |      DFR             |      Victor SPX       |          CIM           |     40    |   N/A  |
-|     CAN       |      DFL             |      Victor SPX       |          CIM           |     40    |   N/A  |
-|     CAN       |      DBR             |      Victor SPX       |          CIM           |     40    |   N/A  |
-|     CAN       |      DBL             |      Victor SPX       |          CIM           |     40    |   N/A  |
-|     CAN       |      SFR             |      Victor SPX       |          PG            |     30    |   6/7  |
-|     CAN       |      SFL             |      Victor SPX       |          PG            |     30    |   2/3  |
-|     CAN       |      SBR             |      Victor SPX       |          PG            |     30    |   4/5  |
-|     CAN       |      SBL             |      Victor SPX       |          PG            |     30    |   0/1  |
-|     CAN       |      TL1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
-|     CAN       |      TL2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
-|     CAN       |      TR1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
-|     CAN       |      TR2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |
-|     CAN       |      SA              |      Victor SPX       |         CIM            |     30    |   N/A  |
-|     CAN       |      SB              |      Victor SPX       |         CIM            |     30    |   N/A  |
+| PWM/CAN       | Names (Functions)| Motor controller type | Motor type             |  PDP Port |   DIO  |  Software ID  |
+|---------------|----------------------|-----------------------|------------------------|-----------|--------|----------|
+|     CAN       |      DFR             |      Victor SPX       |          CIM           |     40    |   N/A  |     1    |
+|     CAN       |      DFL             |      Victor SPX       |          CIM           |     40    |   N/A  |     2    |
+|     CAN       |      DBR             |      Victor SPX       |          CIM           |     40    |   N/A  |     3    |
+|     CAN       |      DBL             |      Victor SPX       |          CIM           |     40    |   N/A  |     4    |
+|     CAN       |      SFR             |      Victor SPX       |          PG            |     30    |   6/7  |     5    |
+|     CAN       |      SFL             |      Victor SPX       |          PG            |     30    |   2/3  |     6    |
+|     CAN       |      SBR             |      Victor SPX       |          PG            |     30    |   4/5  |     7    |
+|     CAN       |      SBL             |      Victor SPX       |          PG            |     30    |   0/1  |     8    |
+|     CAN       |      TL1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |    N/A   |
+|     CAN       |      TL2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |    N/A   |
+|     CAN       |      TR1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |    N/A   |
+|     CAN       |      TR2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |    N/A   |
+|     CAN       |      SA              |      Victor SPX       |         CIM            |     30    |   N/A  |    N/A   |
+|     CAN       |      SB              |      Victor SPX       |         CIM            |     30    |   N/A  |    N/A   |
 |     PWM (0)   |      LDR             |      Victor SP        |          PG            |     30    |   N/A (if needed tho 9/10)  |
 
 # Motors
