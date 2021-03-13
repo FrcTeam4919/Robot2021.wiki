@@ -11,10 +11,10 @@ This reference may be helpful for determining which fuses to use for a motor: [V
 |     CAN       |      SFL             |      Victor SPX       |          PG            |     30    |   2/3  |     6    |
 |     CAN       |      SBR             |      Victor SPX       |          PG            |     30    |   4/5  |     7    |
 |     CAN       |      SBL             |      Victor SPX       |          PG            |     30    |   0/1  |     8    |
-|     CAN       |      TL1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |    N/A   |
-|     CAN       |      TL2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |    N/A   |
-|     CAN       |      TR1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |    N/A   |
-|     CAN       |      TR2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |    N/A   |
+|     CAN       |      TL1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |     9    |
+|     CAN       |      TL2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |    10    |
+|     CAN       |      TR1  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |    11    |
+|     CAN       |      TR2  (FWD)      |      Spark MAX        |   Andy Mark Red Line   |     40    |   N/A  |    12    |
 |     CAN       |      SA              |      Victor SPX       |         CIM            |     30    |   N/A  |    N/A   |
 |     CAN       |      SB              |      Victor SPX       |         CIM            |     30    |   N/A  |    N/A   |
 |     PWM (0)   |      LDR             |      Victor SP        |          PG            |     30    |   N/A (if needed tho 9/10)  |
