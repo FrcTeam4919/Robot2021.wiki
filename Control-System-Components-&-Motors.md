@@ -1,7 +1,7 @@
 
 This reference may be helpful for determining which fuses to use for a motor: [VEX Robotics Motor Table](Http://motors.vex.com). Any motor with a max power of greater than 330 should be on the 40A breaker.
 # Motor connections
-| PWM/CAN       | Functions (Direction)| Motor controller type | Motor type             |  PDP Port |   DIO  |
+| PWM/CAN       | Names (Functions)| Motor controller type | Motor type             |  PDP Port |   DIO  |
 |---------------|----------------------|-----------------------|------------------------|-----------|--------|
 |     CAN       |      DFR             |      Victor SPX       |          CIM           |     40    |   N/A  |
 |     CAN       |      DFL             |      Victor SPX       |          CIM           |     40    |   N/A  |
