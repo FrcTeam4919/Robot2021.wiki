@@ -24,7 +24,7 @@ PP15/45-HOUSING W/SPG-BLACK
 * .10 ea. Qty 10
 
 
-# Automation Direct $35 at automjationdirect.com by Aug. 31, 2021
+# Automation Direct $35 at automationdirect.com by Aug. 31, 2021
 * https://www.automationdirect.com/videos/video?videoToPlay=G2D82iNV33g
 * https://library.automationdirect.com/free-first-voucher/
 
