@@ -48,10 +48,8 @@ AMPMODU MTE, Connector Contact, Pin, Wire-to-Board, 26 – 22AWG Wire Size, 254 
 * https://www.te.com/usa-en/product-5-104505-2.html
 
 # Innovation First, Inc.  $50 at vexpro.com by May 31, 2021
-Voltage Regulator Module
+Voltage Regulator Module (we have 2, could use a spare)
 * https://www.vexrobotics.com/217-4245.html
 * $44.99
 
-Falcon 500
-* https://www.vexrobotics.com/217-6515.html
-* $139.99
+Also have gears etc. 
