@@ -29,3 +29,10 @@ The Andymark swerve module has 3 options for encoders.
 * Requires advanced calibration for more precise degree measurements
 * https://www.andymark.com/products/lamprey-absolute-encoder
 * More info is available on Team 221 site http://www.team221.com/viewproduct.php?id=155
+
+## Next Steps
+Never assume that you know what the output is.  The robot code should display outputs continuously updating for the needed sensors.  For swerve drive this includes
+* gyro - needs to accurately show degrees from 0 - 360 when the robot is rotated.
+* Steering encoders - display 4 encoder outputs for the 4 wheels between -180 to +180 when a wheel is rotated 180 degrees in either direction.
+
+If these outputs are not displayed accurately then sensor calibration or other troubleshooting is required before implementing the swerve drive logic.
