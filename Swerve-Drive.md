@@ -8,3 +8,6 @@ This is the swerve drive module team 4019 purchased with the default configurati
 * PG Steer motor
 
 Another write up on Pivot Drive (another name for swerve drive) from Andymark.  https://team1640.com/wiki/index.php/DEWBOT_VII_Drive_Train
+
+Here is an example swerve drive simulation from 2021 in Java!
+* https://github.com/4201VitruvianBots/2021SwerveSim
