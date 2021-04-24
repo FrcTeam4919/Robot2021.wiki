@@ -11,3 +11,18 @@ Another write up on Pivot Drive (another name for swerve drive) from Andymark.  
 
 Here is an example swerve drive simulation from 2021 in Java!
 * https://github.com/4201VitruvianBots/2021SwerveSim
+
+## Encoders
+The Andymark swerve module has 3 options for encoders.
+1. PG incremental encoder is installed on backside of the PG motor.  This encoder can be used to determine the steering angle provided that all the modules start facing forward. 
+* Must keep track of rotations based on starting position
+* 7 pulses per revolution of the drive shaft.
+* https://www.andymark.com/products/hall-effect-two-channel-encoder
+
+2. MA3 absolute encoder. The user has the option of 5 mounting locations for this encoder.  The absolute encoder outputs the absolute position of the drive shaft.  **This is recommended in many swerve drive examples**
+* reports the shaft position over 360 with no stops or gaps
+* Analog encoder where a half turn (180*) = 2.5V
+* https://www.andymark.com/products/ma3-absolute-encoder-with-cable
+
+3. "Lamprey" large bore absolute encoder.  
+* 
