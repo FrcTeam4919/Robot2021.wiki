@@ -1,6 +1,15 @@
 Welcome to the Robot_2021 wiki!
 
+## Game Analysis
 
+
+## Design Process
+
+## Control Systems
+
+### Motor Controllers
+
+### Pneumatics
 
 
 # Programming the CAN Bus
