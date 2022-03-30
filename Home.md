@@ -7,10 +7,6 @@ Welcome to the Robot_2021 wiki!
 
 ## Control Systems
 
-### Motor Controllers
-
-### Pneumatics
-
 
 # Programming the CAN Bus
 ## VictorSPX
