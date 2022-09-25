@@ -20,6 +20,10 @@ Welcome to the Robot_2021 wiki!
 
 
 # FRC CAN Bus Reference Information
+* WPI Lib CAN Information: https://docs.wpilib.org/en/stable/docs/software/can-devices/index.html
+
+
+# Dead Links
 * FRC CAN ID Specs: https://media.screensteps.com/attachment_assets/assets/002/527/448/original/FRC_CAN_Device_Specifications.docx
 * CAN Class https://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/CAN.html
 * CAN Session Mix: https://first.wpi.edu/FRC/roborio/release/docs/cpp/CANSessionMux_8h_source.html
