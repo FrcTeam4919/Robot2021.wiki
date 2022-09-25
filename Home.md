@@ -22,7 +22,7 @@ Welcome to the Robot_2021 wiki!
   * Need to have the Third-party vendor libraries in the vendordeps directory 
 * [Add third party libraries to VS Code](https://docs.ctre-phoenix.com/en/latest/ch05a_CppJava.html)
 * Write the software, assign CAN IDs to the VictorSPX Objects
-* Use Phoenix software to program those CAN IDs into the corresponding Controllers
+* [Configure ](https://docs.ctre-phoenix.com/en/latest/ch06_PrepRobot.html)and use the Phoenix software to [program those CAN IDs](https://docs.ctre-phoenix.com/en/latest/ch08_BringUpCAN.html) into the corresponding Controllers
 * Deploy and test the software
 * Troubleshoot
 
