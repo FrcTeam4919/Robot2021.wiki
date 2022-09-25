@@ -15,9 +15,6 @@ Welcome to the Robot_2021 wiki!
 * Software Examples: https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages/tree/master/Java%20General
 * Java API Doc: http://www.ctr-electronics.com/downloads/api/java/html/index.html
 
-## Talon
-* https://docs.wpilib.org/en/stable/docs/software/can-devices/third-party-devices.html
-
 ## Spark MAX
 * Software Resources: https://www.revrobotics.com/software/
 
